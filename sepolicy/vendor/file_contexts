@@ -1,0 +1,2 @@
+# Replace the Magisk bind-mount relabel from post-fs-data.sh with proper build-time labeling.
+/(vendor|system/vendor)/lib64/libwa_cap_refocus\.so    u:object_r:same_process_hal_file:s0

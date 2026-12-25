@@ -1,0 +1,35 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+// Pluggable prebuilt module for Xiaomi Camera 6.8.002090.2 (emerald port r6).
+//
+
+soong_namespace {}
+
+android_app_import {
+    name: "XiaomiCamera",
+    apk: "prebuilt/system/priv-app/XiaomiCamera/XiaomiCamera.apk",
+    presigned: true,
+    preprocessed: true,
+    privileged: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    overrides: [
+        "Aperture",
+        "Camera2",
+        "Snap",
+    ],
+}
+
+android_app_import {
+    name: "MiuiCameraIconOverlay",
+    apk: "prebuilt/product/overlay/MiuiCameraIconOverlay/MiuiCameraIconOverlay.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    relative_install_path: "overlay",
+}
